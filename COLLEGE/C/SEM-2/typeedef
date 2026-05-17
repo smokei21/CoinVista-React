@@ -1,0 +1,9 @@
+#include <stdio.h>
+
+typedef int in;
+
+int main() {
+    in a,b;
+     
+     return 0;
+}

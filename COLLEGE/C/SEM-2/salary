@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+int main(int argc, char *argv[]) {
+    double basicsalary, hrA, dA, pF, gross_salary, net;
+    printf("Enter the basic salary: ");
+    scanf("%lf", &basicsalary);
+    hrA = 0.15 * basicsalary;
+    dA = 0.25 * basicsalary;
+    pF = 0.10 * basicsalary;
+    gross_salary = hrA + dA + pF;
+    net = basicsalary - gross_salary;
+    printf("Net salary is: %.2f\n", net);
+    return 0;
+}
+

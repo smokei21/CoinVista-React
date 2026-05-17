@@ -1,0 +1,10 @@
+#include <stdio.h>
+int main(){
+    int a=5, b=6;
+    printf("\n a&&b- %d", a&&b);
+    printf("\n a>>1- %d", a>>1);
+    printf("\n a<<1- %d", a<<1);
+    printf("\n ~a - %d", ~a);
+    printf("\n a^b - %d", a^b);
+    return 0;
+}

@@ -1,0 +1,9 @@
+#include <stdio.h>
+int main(){
+    int a=5, b=2;
+    printf("\n a&&b: %d", a&&b);
+    printf("\n a||b: %d", a||b);
+    printf("\n da: %d", da);
+    getch();
+    return 0;
+}

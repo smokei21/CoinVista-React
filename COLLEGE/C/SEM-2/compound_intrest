@@ -1,0 +1,25 @@
+#include <stdio.h>
+#include <math.h>
+
+int main() {
+    double principal, rate, time, compounded_per_year, compounded_interest;
+
+    printf("Enter the principal amount: ");
+    scanf("%lf", &principal);
+
+    printf("Enter the annual interest rate (in percentage): ");
+    scanf("%lf", &rate);
+    rate /= 100; // convert the rate to decimal form
+
+    printf("Enter the number of times the interest is compounded per year: ");
+    scanf("%lf", &compounded_per_year);
+
+    printf("Enter the number of years: ");
+    scanf("%lf", &time);
+
+    compounded_interest = principal * pow(1 + rate/compounded_per_year, compounded_per_year*time) - principal;
+
+    printf("The compounded interest is: %.2lf\n", compounded_interest);
+
+    return 0;
+}
